@@ -1,12 +1,12 @@
 import os
 
-LINE = (
-    "Your neighbours all stand on the same glacier, sir \u2014 but this "
-    "cube is yours alone: a stage, a mirror and a cocktail bar, the only "
-    "ice on the berg with your name on it."
-)
+LINE = "Your tuxedo is flawless \u2014 but have you ever actually seen it? This ice is a mirror: one look, and you\u2019ll finally know why the whole colony stares \u2014 and why the ladies keep waddling over."
 
-out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-os.makedirs(out_dir, exist_ok=True)
-with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-    f.write(LINE + "\n")
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE)
+
+if __name__ == "__main__":
+    main()
